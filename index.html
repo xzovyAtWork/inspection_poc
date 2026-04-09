@@ -164,12 +164,9 @@
     <a href="#unit-info">Unit Info</a>
     <a href="#worker-info">Worker Info</a>
 
-    <!-- Existing sections -->
-    <a href="#section2">Section A – Visual Checks</a>
-    <a href="#section3">Section B – Electrical</a>
-
     <!-- Newly added sections -->
     <a href="#prechecks">Pre‑Start Checks</a>
+    <a href="#controls">Controls</a>
     <a href="#evap">Evaporative Cooling</a>
     <a href="#motors">Motor Section</a>
 
@@ -202,7 +199,7 @@
         <input type="text" required>
 
         <label>Date</label>
-        <input type="text" required>
+        <input type="date" required>
 
     </div>
 
@@ -217,7 +214,7 @@
         <button>Add Worker</button>
     </div>
 
-    <!-- Section A -->
+    <!-- Prechecks -->
     <div class="section" id="prechecks">
         <h2>Section – Pre‑Start Checks</h2>
     
@@ -265,7 +262,7 @@
     
         <!-- Precheck 4 -->
         <div class="test-point">
-            <div class="test-title">4. Verify bypass & face damper orientation (Left/Right hand unit)</div>
+            <div class="test-title">4. Verify bypass & face damper orientation </div>
             <div class="radio-group">
                 <label><input type="radio" name="pc4"> Pass</label>
                 <label><input type="radio" name="pc4"> Fail</label>
@@ -307,7 +304,7 @@
     
         <!-- Precheck 7 -->
         <div class="test-point">
-            <div class="test-title">7. Verify filter bank Magnehelic model 2002 (0–2” W.C.)</div>
+            <div class="test-title">7. Verify filter bank Magnehelic model 2002 </div>
             <div class="radio-group">
                 <label><input type="radio" name="pc7"> Pass</label>
                 <label><input type="radio" name="pc7"> Fail</label>
@@ -321,7 +318,7 @@
     
         <!-- Precheck 8 -->
         <div class="test-point">
-            <div class="test-title">8. ALC DIP switch settings (AO/BO, 0–10V or 0–20mA)</div>
+            <div class="test-title">8. ALC DIP switch settings </div>
             <div class="radio-group">
                 <label><input type="radio" name="pc8"> Pass</label>
                 <label><input type="radio" name="pc8"> Fail</label>
@@ -402,11 +399,550 @@
             <label>Fixed?</label>
             <input type="checkbox">
         </div>
+
+        <div class="section" id="megger">
+            <h2>Megger & Continuity Tests</h2>
+        
+            <!-- Motor 1 -->
+            <div class="test-point">
+                <div class="test-title">1. Supply Fan Motor 1 – Megger & Lead Resistance</div>
+        
+                <div class="radio-group">
+                    <label><input type="radio" name="meg1"> Pass</label>
+                    <label><input type="radio" name="meg1"> Fail</label>
+                    <label><input type="radio" name="meg1"> Incomplete</label>
+                </div>
+        
+                <label>Lead Resistance (Ohms)</label>
+                <input type="text" placeholder="A-B">
+                <input type="text" placeholder="A-C">
+                <input type="text" placeholder="B-C">
+        
+                <label>Megger (GΩ)</label>
+                <input type="text" placeholder="A-Ground">
+                <input type="text" placeholder="B-Ground">
+                <input type="text" placeholder="C-Ground">
+        
+                <label>Comments</label>
+                <input type="text">
+        
+                <label>Fixed?</label>
+                <input type="checkbox">
+            </div>
+        
+            <!-- Motor 2 -->
+            <div class="test-point">
+                <div class="test-title">2. Supply Fan Motor 2 – Megger & Lead Resistance</div>
+        
+                <div class="radio-group">
+                    <label><input type="radio" name="meg2"> Pass</label>
+                    <label><input type="radio" name="meg2"> Fail</label>
+                    <label><input type="radio" name="meg2"> Incomplete</label>
+                </div>
+        
+                <label>Lead Resistance (Ohms)</label>
+                <input type="text" placeholder="A-B">
+                <input type="text" placeholder="A-C">
+                <input type="text" placeholder="B-C">
+        
+                <label>Megger (GΩ)</label>
+                <input type="text" placeholder="A-Ground">
+                <input type="text" placeholder="B-Ground">
+                <input type="text" placeholder="C-Ground">
+        
+                <label>Comments</label>
+                <input type="text">
+        
+                <label>Fixed?</label>
+                <input type="checkbox">
+            </div>
+        
+            <!-- Motor 3 -->
+            <div class="test-point">
+                <div class="test-title">3. Supply Fan Motor 3 – Megger & Lead Resistance</div>
+        
+                <div class="radio-group">
+                    <label><input type="radio" name="meg3"> Pass</label>
+                    <label><input type="radio" name="meg3"> Fail</label>
+                    <label><input type="radio" name="meg3"> Incomplete</label>
+                </div>
+        
+                <label>Lead Resistance (Ohms)</label>
+                <input type="text" placeholder="A-B">
+                <input type="text" placeholder="A-C">
+                <input type="text" placeholder="B-C">
+        
+                <label>Megger (GΩ)</label>
+                <input type="text" placeholder="A-Ground">
+                <input type="text" placeholder="B-Ground">
+                <input type="text" placeholder="C-Ground">
+        
+                <label>Comments</label>
+                <input type="text">
+        
+                <label>Fixed?</label>
+                <input type="checkbox">
+            </div>
+        
+            <!-- Motor 4 -->
+            <div class="test-point">
+                <div class="test-title">4. Supply Fan Motor 4 – Megger & Lead Resistance</div>
+        
+                <div class="radio-group">
+                    <label><input type="radio" name="meg4"> Pass</label>
+                    <label><input type="radio" name="meg4"> Fail</label>
+                    <label><input type="radio" name="meg4"> Incomplete</label>
+                </div>
+        
+                <label>Lead Resistance (Ohms)</label>
+                <input type="text" placeholder="A-B">
+                <input type="text" placeholder="A-C">
+                <input type="text" placeholder="B-C">
+        
+                <label>Megger (GΩ)</label>
+                <input type="text" placeholder="A-Ground">
+                <input type="text" placeholder="B-Ground">
+                <input type="text" placeholder="C-Ground">
+        
+                <label>Comments</label>
+                <input type="text">
+        
+                <label>Fixed?</label>
+                <input type="checkbox">
+            </div>
+        
+            <!-- Motor 5 -->
+            <div class="test-point">
+                <div class="test-title">5. Supply Fan Motor 5 – Megger & Lead Resistance</div>
+        
+                <div class="radio-group">
+                    <label><input type="radio" name="meg5"> Pass</label>
+                    <label><input type="radio" name="meg5"> Fail</label>
+                    <label><input type="radio" name="meg5"> Incomplete</label>
+                </div>
+        
+                <label>Lead Resistance (Ohms)</label>
+                <input type="text" placeholder="A-B">
+                <input type="text" placeholder="A-C">
+                <input type="text" placeholder="B-C">
+        
+                <label>Megger (GΩ)</label>
+                <input type="text" placeholder="A-Ground">
+                <input type="text" placeholder="B-Ground">
+                <input type="text" placeholder="C-Ground">
+        
+                <label>Comments</label>
+                <input type="text">
+        
+                <label>Fixed?</label>
+                <input type="checkbox">
+            </div>
+        
+            <!-- Motor 6 -->
+            <div class="test-point">
+                <div class="test-title">6. Supply Fan Motor 6 – Megger & Lead Resistance</div>
+        
+                <div class="radio-group">
+                    <label><input type="radio" name="meg6"> Pass</label>
+                    <label><input type="radio" name="meg6"> Fail</label>
+                    <label><input type="radio" name="meg6"> Incomplete</label>
+                </div>
+        
+                <label>Lead Resistance (Ohms)</label>
+                <input type="text" placeholder="A-B">
+                <input type="text" placeholder="A-C">
+                <input type="text" placeholder="B-C">
+        
+                <label>Megger (GΩ)</label>
+                <input type="text" placeholder="A-Ground">
+                <input type="text" placeholder="B-Ground">
+                <input type="text" placeholder="C-Ground">
+        
+                <label>Comments</label>
+                <input type="text">
+        
+                <label>Fixed?</label>
+                <input type="checkbox">
+            </div>
+        
+            <div style="margin-top: 10px; font-size: 14px; color: #555;">
+                <strong>Note:</strong> Megger wires for 1 minute at 2500 VDC.
+            </div>
+        </div>
     </div>
-    <!-- Section B -->
+<div class="section" id="controls">
+        <h2>Controls – Input/Output Verification</h2>
+    
+        <!-- Controls 1 -->
+        <div class="test-point">
+            <div class="test-title">1. Supply Air Temp Sensor </div>
+            <div class="test-description">Verify controller reading matches expected temperature range.</div>
+            <div class="radio-group">
+                <label><input type="radio" name="ctrl1"> Pass</label>
+                <label><input type="radio" name="ctrl1"> Fail</label>
+                <label><input type="radio" name="ctrl1"> Incomplete</label>
+            </div>
+            <label>Controller Reading</label>
+            <input type="text">
+            <label>Fixed?</label>
+            <input type="checkbox">
+        </div>
+    
+        <!-- Controls 2 -->
+        <div class="test-point">
+            <div class="test-title">2. Face Damper Position Feedback </div>
+            <div class="test-description">Verify feedback at 50% and 100% command.</div>
+            <div class="radio-group">
+                <label><input type="radio" name="ctrl2"> Pass</label>
+                <label><input type="radio" name="ctrl2"> Fail</label>
+                <label><input type="radio" name="ctrl2"> Incomplete</label>
+            </div>
+            <label>Comments</label>
+            <input type="text" placeholder="Record feedback values">
+            <label>Fixed?</label>
+            <input type="checkbox">
+        </div>
+    
+        <!-- Controls 3 -->
+        <div class="test-point">
+            <div class="test-title">3. Bypass Damper Position Feedback </div>
+            <div class="test-description">Verify feedback at 50% and 100% command.</div>
+            <div class="radio-group">
+                <label><input type="radio" name="ctrl3"> Pass</label>
+                <label><input type="radio" name="ctrl3"> Fail</label>
+                <label><input type="radio" name="ctrl3"> Incomplete</label>
+            </div>
+            <label>Comments</label>
+            <input type="text">
+            <label>Fixed?</label>
+            <input type="checkbox">
+        </div>
+    
+        <!-- Controls 4 -->
+        <div class="test-point">
+            <div class="test-title">4. Conductivity Sensor </div>
+            <div class="test-description">Verify mA signal is within expected range.</div>
+            <div class="radio-group">
+                <label><input type="radio" name="ctrl4"> Pass</label>
+                <label><input type="radio" name="ctrl4"> Fail</label>
+                <label><input type="radio" name="ctrl4"> Incomplete</label>
+            </div>
+            <label>Comments</label>
+            <input type="text">
+            <label>Fixed?</label>
+            <input type="checkbox">
+        </div>
+    
+        <!-- Controls 5 -->
+        <div class="test-point">
+            <div class="test-title">5. Mixed Air Temp Sensor </div>
+            <div class="test-description">Verify controller reading matches expected temperature range.</div>
+            <div class="radio-group">
+                <label><input type="radio" name="ctrl5"> Pass</label>
+                <label><input type="radio" name="ctrl5"> Fail</label>
+                <label><input type="radio" name="ctrl5"> Incomplete</label>
+            </div>
+            <label>Controller Reading</label>
+            <input type="text">
+            <label>Fixed?</label>
+            <input type="checkbox">
+        </div>
+    
+        <!-- Controls 6 -->
+        <div class="test-point">
+            <div class="test-title">6. Supply Air Humidity Sensor RH1 </div>
+            <div class="test-description">Take reading with sensor cap removed.</div>
+            <div class="radio-group">
+                <label><input type="radio" name="ctrl6"> Pass</label>
+                <label><input type="radio" name="ctrl6"> Fail</label>
+                <label><input type="radio" name="ctrl6"> Incomplete</label>
+            </div>
+            <label>Controller Reading</label>
+            <input type="text">
+            <label>Fixed?</label>
+            <input type="checkbox">
+        </div>
+    
+        <!-- Controls 7 -->
+        <div class="test-point">
+            <div class="test-title">7. Supply Air Humidity Sensor RH2 </div>
+            <div class="test-description">Take reading with sensor cap removed.</div>
+            <div class="radio-group">
+                <label><input type="radio" name="ctrl7"> Pass</label>
+                <label><input type="radio" name="ctrl7"> Fail</label>
+                <label><input type="radio" name="ctrl7"> Incomplete</label>
+            </div>
+            <label>Controller Reading</label>
+            <input type="text">
+            <label>Fixed?</label>
+            <input type="checkbox">
+        </div>
+    
+        <!-- Controls 8 -->
+        <div class="test-point">
+            <div class="test-title">8. Supply Fan Speed Command </div>
+            <div class="test-description">Verify VDC output matches command.</div>
+            <div class="radio-group">
+                <label><input type="radio" name="ctrl8"> Pass</label>
+                <label><input type="radio" name="ctrl8"> Fail</label>
+                <label><input type="radio" name="ctrl8"> Incomplete</label>
+            </div>
+            <label>VDC Output</label>
+            <input type="text">
+            <label>Fixed?</label>
+            <input type="checkbox">
+        </div>
+    
+        <!-- Controls 9 -->
+        <div class="test-point">
+            <div class="test-title">9. Face Damper Command </div>
+            <div class="test-description">Verify VDC output for dampers 1, 2, and 3.</div>
+            <div class="radio-group">
+                <label><input type="radio" name="ctrl9"> Pass</label>
+                <label><input type="radio" name="ctrl9"> Fail</label>
+                <label><input type="radio" name="ctrl9"> Incomplete</label>
+            </div>
+            <label>VDC Output</label>
+            <input type="text">
+            <label>Fixed?</label>
+            <input type="checkbox">
+        </div>
+    
+        <!-- Controls 10 -->
+        <div class="test-point">
+            <div class="test-title">10. Bypass Damper Command </div>
+            <div class="test-description">Verify VDC output for bypass dampers 1 & 2.</div>
+            <div class="radio-group">
+                <label><input type="radio" name="ctrl10"> Pass</label>
+                <label><input type="radio" name="ctrl10"> Fail</label>
+                <label><input type="radio" name="ctrl10"> Incomplete</label>
+            </div>
+            <label>VDC Output</label>
+            <input type="text">
+            <label>Fixed?</label>
+            <input type="checkbox">
+        </div>
+    
+        <!-- Controls 11 -->
+        <div class="test-point">
+            <div class="test-title">11. Supply Airflow Value </div>
+            <div class="test-description">Verify airflow increases with fan speed.</div>
+            <div class="radio-group">
+                <label><input type="radio" name="ctrl11"> Pass</label>
+                <label><input type="radio" name="ctrl11"> Fail</label>
+                <label><input type="radio" name="ctrl11"> Incomplete</label>
+            </div>
+            <label>VDC Reading</label>
+            <input type="text">
+            <label>Fixed?</label>
+            <input type="checkbox">
+        </div>
+    
+        <!-- Controls 12 -->
+        <div class="test-point">
+            <div class="test-title">12. Supply Fan VFD Speed Feedback </div>
+            <div class="test-description">Verify VFD feedback matches command.</div>
+            <div class="radio-group">
+                <label><input type="radio" name="ctrl12"> Pass</label>
+                <label><input type="radio" name="ctrl12"> Fail</label>
+                <label><input type="radio" name="ctrl12"> Incomplete</label>
+            </div>
+            <label>VDC Reading</label>
+            <input type="text">
+            <label>Fixed?</label>
+            <input type="checkbox">
+        </div>
+    
+        <!-- Controls 13 -->
+        <div class="test-point">
+            <div class="test-title">13. Media Drain Pan Leak Detector </div>
+            <div class="test-description">Verify correct wiring .</div>
+            <div class="radio-group">
+                <label><input type="radio" name="ctrl13"> Pass</label>
+                <label><input type="radio" name="ctrl13"> Fail</label>
+                <label><input type="radio" name="ctrl13"> Incomplete</label>
+            </div>
+            <label>Comments</label>
+            <input type="text" placeholder="Confirm wiring matches ALC drawing">
+            <label>Fixed?</label>
+            <input type="checkbox">
+        </div>
+    
+        <!-- Controls 14 -->
+        <div class="test-point">
+            <div class="test-title">14. NPW Fill Valve Feedback </div>
+            <div class="test-description">Verify S1–S3 contact opens when valve is mechanically open.</div>
+            <div class="radio-group">
+                <label><input type="radio" name="ctrl14"> Pass</label>
+                <label><input type="radio" name="ctrl14"> Fail</label>
+                <label><input type="radio" name="ctrl14"> Incomplete</label>
+            </div>
+            <label>Comments</label>
+            <input type="text">
+            <label>Fixed?</label>
+            <input type="checkbox">
+        </div>
+    
+        <!-- Controls 15 -->
+        <div class="test-point">
+            <div class="test-title">15. CWD Drain Valve Feedback </div>
+            <div class="test-description">Verify S1–S2 contact closes when valve is mechanically closed.</div>
+            <div class="radio-group">
+                <label><input type="radio" name="ctrl15"> Pass</label>
+                <label><input type="radio" name="ctrl15"> Fail</label>
+                <label><input type="radio" name="ctrl15"> Incomplete</label>
+            </div>
+            <label>Comments</label>
+            <input type="text">
+            <label>Fixed?</label>
+            <input type="checkbox">
+        </div>
+    
+        <!-- Controls 16 -->
+        <div class="test-point">
+            <div class="test-title">16. Evap Cooler Level Switches </div>
+            <div class="test-description">Verify NO contact operation for all three level switches.</div>
+            <div class="radio-group">
+                <label><input type="radio" name="ctrl16"> Pass</label>
+                <label><input type="radio" name="ctrl16"> Fail</label>
+                <label><input type="radio" name="ctrl16"> Incomplete</label>
+            </div>
+            <label>Comments</label>
+            <input type="text">
+            <label>Fixed?</label>
+            <input type="checkbox">
+        </div>
+    
+        <!-- Controls 17 -->
+        <div class="test-point">
+            <div class="test-title">17. Evap Cooler Pump Status </div>
+            <div class="test-description">Verify current switch CSW7 closes when pump is ON.</div>
+            <div class="radio-group">
+                <label><input type="radio" name="ctrl17"> Pass</label>
+                <label><input type="radio" name="ctrl17"> Fail</label>
+                <label><input type="radio" name="ctrl17"> Incomplete</label>
+            </div>
+            <label>Comments</label>
+            <input type="text">
+            <label>Fixed?</label>
+            <input type="checkbox">
+        </div>
+    
+        <!-- Controls 18 -->
+        <div class="test-point">
+            <div class="test-title">18. NPW Fill Valve Command </div>
+            <div class="test-description">Verify actuator pointer “1” (closed) with selector switch Y2.</div>
+            <div class="radio-group">
+                <label><input type="radio" name="ctrl18"> Pass</label>
+                <label><input type="radio" name="ctrl18"> Fail</label>
+                <label><input type="radio" name="ctrl18"> Incomplete</label>
+            </div>
+            <label>Comments</label>
+            <input type="text" placeholder="Only set actuator when no command is present">
+            <label>Fixed?</label>
+            <input type="checkbox">
+        </div>
+    
+        <!-- Controls 19 -->
+        <div class="test-point">
+            <div class="test-title">19. CWD Drain Valve Command </div>
+            <div class="test-description">Verify actuator pointer “0” (open) with selector switch Y1.</div>
+            <div class="radio-group">
+                <label><input type="radio" name="ctrl19"> Pass</label>
+                <label><input type="radio" name="ctrl19"> Fail</label>
+                <label><input type="radio" name="ctrl19"> Incomplete</label>
+            </div>
+            <label>Comments</label>
+            <input type="text">
+            <label>Fixed?</label>
+            <input type="checkbox">
+        </div>
+    
+        <!-- Controls 20 -->
+        <div class="test-point">
+            <div class="test-title">20. Bleed Control Valve Command </div>
+            <div class="radio-group">
+                <label><input type="radio" name="ctrl20"> Pass</label>
+                <label><input type="radio" name="ctrl20"> Fail</label>
+                <label><input type="radio" name="ctrl20"> Incomplete</label>
+            </div>
+            <label>Comments</label>
+            <input type="text">
+            <label>Fixed?</label>
+            <input type="checkbox">
+        </div>
+    
+        <!-- Controls 21 -->
+        <div class="test-point">
+            <div class="test-title">21. Evap Cooler Pump Command </div>
+            <div class="radio-group">
+                <label><input type="radio" name="ctrl21"> Pass</label>
+                <label><input type="radio" name="ctrl21"> Fail</label>
+                <label><input type="radio" name="ctrl21"> Incomplete</label>
+            </div>
+            <label>Comments</label>
+            <input type="text">
+            <label>Fixed?</label>
+            <input type="checkbox">
+        </div>
+    
+        <!-- Controls 22 -->
+        <div class="test-point">
+            <div class="test-title">22. Supply Fan Start/Stop </div>
+            <div class="radio-group">
+                <label><input type="radio" name="ctrl22"> Pass</label>
+                <label><input type="radio" name="ctrl22"> Fail</label>
+                <label><input type="radio" name="ctrl22"> Incomplete</label>
+            </div>
+            <label>Comments</label>
+            <input type="text">
+            <label>Fixed?</label>
+            <input type="checkbox">
+        </div>
+    
+        <!-- Controls 23 -->
+        <div class="test-point">
+            <div class="test-title">23. Supply Fan Status Inputs </div>
+            <div class="test-description">Verify each motor status input changes correctly.</div>
+            <div class="radio-group">
+                <label><input type="radio" name="ctrl23"> Pass</label>
+                <label><input type="radio" name="ctrl23"> Fail</label>
+                <label><input type="radio" name="ctrl23"> Incomplete</label>
+            </div>
+            <label>Comments</label>
+            <input type="text" placeholder="SF1–SF6 status">
+            <label>Fixed?</label>
+            <input type="checkbox">
+        </div>
+    
+        <!-- Controls 24 -->
+        <div class="test-point">
+            <div class="test-title">24. VFD Status & Fault Inputs </div>
+            <div class="radio-group">
+                <label><input type="radio" name="ctrl24"> Pass</label>
+                <label><input type="radio" name="ctrl24"> Fail</label>
+                <label><input type="radio" name="ctrl24"> Incomplete</label>
+            </div>
+            <label>Comments</label>
+            <input type="text">
+            <label>Fixed?</label>
+            <input type="checkbox">
+        </div>
+    
+        <!-- Controls 25 -->
+        <div class="test-point">
+            <div class="test-title">25. UPS & Transformer Power Monitor </div>
+            <div class="radio-group">
+                <label><input type="radio" name="ctrl25"> Pass</label>
+                <label><input type="radio" name="ctrl25"> Fail</label>
+                <label><input type="radio" name="ctrl25"> Incomplete</label>
+            </div>
+        </div>
+    </div>
+    <!-- Evap -->
     <div class="section" id="evap">
         <h2>Evaporative Cooling</h2>
-    
+        
         <!-- Controls 1 -->
         <div class="test-point">
             <div class="test-title">1. Controller test points – verify all I/O</div>
@@ -493,7 +1029,7 @@
     
         <!-- Evap 5 -->
         <div class="test-point">
-            <div class="test-title">7. Verify GPM flow meter (2–20 GPM), set to 10 GPM</div>
+            <div class="test-title">7. Verify GPM flow meter , set to 10 GPM</div>
             <div class="radio-group">
                 <label><input type="radio" name="ev7"> Pass</label>
                 <label><input type="radio" name="ev7"> Fail</label>
@@ -533,138 +1069,7 @@
             <input type="checkbox">
         </div>
     </div>
-
-
-    <div class="section" id="evap">
-        <h2>Evaporative Cooling</h2>
-    
-        <!-- Controls 1 -->
-        <div class="test-point">
-            <div class="test-title">1. Controller test points – verify all I/O</div>
-            <div class="radio-group">
-                <label><input type="radio" name="ev1"> Pass</label>
-                <label><input type="radio" name="ev1"> Fail</label>
-                <label><input type="radio" name="ev1"> Incomplete</label>
-            </div>
-            <label>Comments</label>
-            <input type="text">
-            <label>Fixed?</label>
-            <input type="checkbox">
-        </div>
-    
-        <!-- Controls 2 -->
-        <div class="test-point">
-            <div class="test-title">2. Check supply fan backdraft dampers for free movement</div>
-            <div class="radio-group">
-                <label><input type="radio" name="ev2"> Pass</label>
-                <label><input type="radio" name="ev2"> Fail</label>
-                <label><input type="radio" name="ev2"> Incomplete</label>
-            </div>
-            <label>Comments</label>
-            <input type="text" placeholder="Check actuator fail positions">
-            <label>Fixed?</label>
-            <input type="checkbox">
-        </div>
-    
-        <!-- Evap 1 -->
-        <div class="test-point">
-            <div class="test-title">3. Verify sump tank float switch heights</div>
-            <div class="radio-group">
-                <label><input type="radio" name="ev3"> Pass</label>
-                <label><input type="radio" name="ev3"> Fail</label>
-                <label><input type="radio" name="ev3"> Incomplete</label>
-            </div>
-            <label>Comments</label>
-            <input type="text" placeholder="WLL 2”, WOL 3¾”, WHL 7¼”">
-            <label>Fixed?</label>
-            <input type="checkbox">
-        </div>
-    
-        <!-- Evap 2 -->
-        <div class="test-point">
-            <div class="test-title">4. Fill/supply job valve float installed</div>
-            <div class="radio-group">
-                <label><input type="radio" name="ev4"> Pass</label>
-                <label><input type="radio" name="ev4"> Fail</label>
-                <label><input type="radio" name="ev4"> Incomplete</label>
-            </div>
-            <label>Comments</label>
-            <input type="text" placeholder="Set job valve for 5” water level">
-            <label>Fixed?</label>
-            <input type="checkbox">
-        </div>
-    
-        <!-- Evap 3 -->
-        <div class="test-point">
-            <div class="test-title">5. Fill sump tank, verify WLL relay interlock</div>
-            <div class="radio-group">
-                <label><input type="radio" name="ev5"> Pass</label>
-                <label><input type="radio" name="ev5"> Fail</label>
-                <label><input type="radio" name="ev5"> Incomplete</label>
-            </div>
-            <label>Comments</label>
-            <input type="text">
-            <label>Fixed?</label>
-            <input type="checkbox">
-        </div>
-    
-        <!-- Evap 4 -->
-        <div class="test-point">
-            <div class="test-title">6. Open bleed circuit, verify bleed solenoid flow</div>
-            <div class="radio-group">
-                <label><input type="radio" name="ev6"> Pass</label>
-                <label><input type="radio" name="ev6"> Fail</label>
-                <label><input type="radio" name="ev6"> Incomplete</label>
-            </div>
-            <label>Comments</label>
-            <input type="text">
-            <label>Fixed?</label>
-            <input type="checkbox">
-        </div>
-    
-        <!-- Evap 5 -->
-        <div class="test-point">
-            <div class="test-title">7. Verify GPM flow meter (2–20 GPM), set to 10 GPM</div>
-            <div class="radio-group">
-                <label><input type="radio" name="ev7"> Pass</label>
-                <label><input type="radio" name="ev7"> Fail</label>
-                <label><input type="radio" name="ev7"> Incomplete</label>
-            </div>
-            <label>Comments</label>
-            <input type="text">
-            <label>Fixed?</label>
-            <input type="checkbox">
-        </div>
-    
-        <!-- Evap 6 -->
-        <div class="test-point">
-            <div class="test-title">8. Water test – run 30 mins, verify no leaks</div>
-            <div class="radio-group">
-                <label><input type="radio" name="ev8"> Pass</label>
-                <label><input type="radio" name="ev8"> Fail</label>
-                <label><input type="radio" name="ev8"> Incomplete</label>
-            </div>
-            <label>Comments</label>
-            <input type="text" placeholder="Leak test / Full water test">
-            <label>Fixed?</label>
-            <input type="checkbox">
-        </div>
-    
-        <!-- Evap 7 -->
-        <div class="test-point">
-            <div class="test-title">9. Take sump pump amp draw</div>
-            <div class="radio-group">
-                <label><input type="radio" name="ev9"> Pass</label>
-                <label><input type="radio" name="ev9"> Fail</label>
-                <label><input type="radio" name="ev9"> Incomplete</label>
-            </div>
-            <label>Comments</label>
-            <input type="text" placeholder="Record amps">
-            <label>Fixed?</label>
-            <input type="checkbox">
-        </div>
-    </div>
-
+    <!-- motors -->
     <div class="section" id="motors">
         <h2>Motors Section</h2>
     
@@ -720,7 +1125,7 @@
             <input type="checkbox">
         </div>
     
-
+    </div>
     <!-- Sign Off -->
     <div class="section" id="section4">
         <h2>Final Sign‑Off</h2>
@@ -735,7 +1140,8 @@
             <option>Shift 2</option>
             <option>Night Shift</option>
         </select>
-
+        <label>Date</label>
+        <input type="date" required>
         <div class="signoff-box">
             <label>
                 <input type="checkbox"> Conditional Sign‑Off
@@ -745,7 +1151,7 @@
         <button class="submit-btn">Submit & Generate PDF</button>
     </div>
 
-</div>
+
 
 </body>
 </html>
